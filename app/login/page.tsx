@@ -20,7 +20,7 @@ export default function Login() {
         })
         const result = await data.json()
 
-        console.log(result)
+        console.log(result, "Testing lang parekoy")
     }
 
     return (
@@ -31,6 +31,7 @@ export default function Login() {
                     <FormInput inputType="text" onChange={(e) => setUsername(e.target.value)} placeholder="username" value={username}/>
                     <FormInput inputType="password" onChange={(e) => setPassword(e.target.value)} className="mt-3" placeholder="password" value={password}/>
                     <Button message="login" onClick={handleLogin} className="w-100 mt-4"/>
+
                 </div>
 
             </div>
